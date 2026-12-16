@@ -4,13 +4,9 @@ An Android expense tracking application built using **Flutter and Dart**, with S
 
 ## Application Screenshots
 
-![Add Expense](assests/Add%20Expense.jpeg)
+![Add Expense](assests/Add%20Expense.jpeg) ![Dashboard](assests/Dashboard%20.jpeg)
 
-![Dashboard](assests/Dashboard%20.jpeg)
-
-![Home](assests/Home.jpeg)
-
-![Menu](assests/Menu.jpeg)
+![Home](assests/Home.jpeg) ![Menu](assests/Menu.jpeg)
 
 ![Split Members](assests/Split%20Members%20.jpeg)
 
