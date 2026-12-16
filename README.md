@@ -2,9 +2,17 @@
 
 An Android expense tracking application built using **Flutter and Dart**, with SQLite for local expense storage and a Python Flask backend for expense analytics.
 
-## Screenshots
+## Application Screenshots
 
-Add your Android application screenshots inside `assets/screenshots/`.
+![Add Expense](assests/Add%20Expense.jpeg)
+
+![Dashboard](assests/Dashboard%20.jpeg)
+
+![Home](assests/Home.jpeg)
+
+![Menu](assests/Menu.jpeg)
+
+![Split Members](assests/Split%20Members%20.jpeg)
 
 
 ## About the Project
